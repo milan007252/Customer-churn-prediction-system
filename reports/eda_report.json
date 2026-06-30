@@ -1,0 +1,159 @@
+{
+  "shape": {
+    "rows": 10000,
+    "columns": 9
+  },
+  "missing_values": {
+    "CustomerID": 0,
+    "Gender": 0,
+    "SeniorCitizen": 0,
+    "Tenure": 0,
+    "MonthlyCharges": 0,
+    "Contract": 0,
+    "PaymentMethod": 0,
+    "Churn": 0,
+    "TotalCharges": 0
+  },
+  "missing_pct": {
+    "CustomerID": 0.0,
+    "Gender": 0.0,
+    "SeniorCitizen": 0.0,
+    "Tenure": 0.0,
+    "MonthlyCharges": 0.0,
+    "Contract": 0.0,
+    "PaymentMethod": 0.0,
+    "Churn": 0.0,
+    "TotalCharges": 0.0
+  },
+  "duplicates": 0,
+  "data_types": {
+    "CustomerID": "int64",
+    "Gender": "str",
+    "SeniorCitizen": "int64",
+    "Tenure": "int64",
+    "MonthlyCharges": "float64",
+    "Contract": "str",
+    "PaymentMethod": "str",
+    "Churn": "int64",
+    "TotalCharges": "float64"
+  },
+  "basic_stats": {
+    "CustomerID": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 4999.5,
+      "std": 2886.8956799071675,
+      "min": 0.0,
+      "25%": 2499.75,
+      "50%": 4999.5,
+      "75%": 7499.25,
+      "max": 9999.0
+    },
+    "Gender": {
+      "count": 10000,
+      "unique": 2,
+      "top": "Male",
+      "freq": 5013,
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "25%": NaN,
+      "50%": NaN,
+      "75%": NaN,
+      "max": NaN
+    },
+    "SeniorCitizen": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 0.4993,
+      "std": 0.5000245118504142,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "Tenure": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 35.955,
+      "std": 20.501761076081294,
+      "min": 1.0,
+      "25%": 18.0,
+      "50%": 36.0,
+      "75%": 54.0,
+      "max": 71.0
+    },
+    "MonthlyCharges": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 70.45103799999998,
+      "std": 28.93569189788136,
+      "min": 20.0,
+      "25%": 45.5275,
+      "50%": 70.58500000000001,
+      "75%": 95.6125,
+      "max": 120.0
+    },
+    "Contract": {
+      "count": 10000,
+      "unique": 3,
+      "top": "One year",
+      "freq": 3455,
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "25%": NaN,
+      "50%": NaN,
+      "75%": NaN,
+      "max": NaN
+    },
+    "PaymentMethod": {
+      "count": 10000,
+      "unique": 4,
+      "top": "Electronic check",
+      "freq": 2516,
+      "mean": NaN,
+      "std": NaN,
+      "min": NaN,
+      "25%": NaN,
+      "50%": NaN,
+      "75%": NaN,
+      "max": NaN
+    },
+    "Churn": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 0.267,
+      "std": 0.4424144810664607,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 1.0,
+      "max": 1.0
+    },
+    "TotalCharges": {
+      "count": 10000.0,
+      "unique": NaN,
+      "top": NaN,
+      "freq": NaN,
+      "mean": 2541.80739,
+      "std": 1879.6453072784198,
+      "min": 21.2,
+      "25%": 1035.0575,
+      "50%": 2117.135,
+      "75%": 3717.3525,
+      "max": 8384.39
+    }
+  }
+}
